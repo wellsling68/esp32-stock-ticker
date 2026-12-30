@@ -63,8 +63,6 @@ sdkconfig.old
 # VS Code Workspace Config
 *.code-workspace
 /.vscode
-components/wifi-sta/include/wifi-secrets.h
-components/api_fetch/include/api_secrets.h
 
 # Altium generated
 **/History/
@@ -75,3 +73,6 @@ components/api_fetch/include/api_secrets.h
 *.PcbDocPreview
 *.~*
 *.Zip
+
+firmware/components/wifi-sta/include/wifi-secrets.h
+firmware/components/api_fetch/include/api_secrets.h
